@@ -19,7 +19,7 @@ jobs:
         run: mkdir staging && cp target/*.jar staging
       
       - name: finish
-        uses: actions/upload-artifact@v2
+        uses: actions/upload-artifact@v7
         with:
           name: Package
           path: staging
